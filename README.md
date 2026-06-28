@@ -29,7 +29,7 @@ Data catatan **tetap tersimpan walau aplikasi ditutup total** dan dapat diakses 
 
 
 
-- **Expo Snack:**[https://snack.expo.dev/@priskalaiacio/eaa2ac]
+- **Expo Snack:**[(https://snack.expo.dev/@priskalaiacio/greedy-red-tea)]
   
 - **GitHub Repo:** [https://github.com/laiapriska24-sys/note-keeper/new/master?filename=README.md]
 
